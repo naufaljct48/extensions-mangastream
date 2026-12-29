@@ -1,22 +1,17 @@
+# Fork lama, sudah tidak dipakai
 
-# MangaStream Repo Index
-[Github Repo](https://github.com/TheNetsky/extensions-mangastream)
-<br>
-Join the [Discord](https://discord.gg/rmf6jQpMU9) for support and more sources!
+Source Paperback bahasa Indonesia sekarang ada di [nopools-ext](https://github.com/naufaljct48/nopools-ext), untuk Paperback 0.9 dan 0.8.
 
-## Current Repo
+**[Buka halaman pemasangan](https://naufaljct48.github.io/nopools-ext/)** dari iPhone atau iPad kamu, lalu tekan tombol sesuai versi Paperback kamu.
 
-| Source Type | Description |          Link |
-| ---        |    ----   |         --- |
-| Stable (0.5)      | Stable versions of the sources. (Deprecated)      | [Click me!](https://thenetsky.github.io/extensions-mangastream/0.5/)    |
-| Stable (0.6)   | Stable versions of the sources. (Recommended)        |  [Click me!](https://thenetsky.github.io/extensions-mangastream/0.6/)    |
-| Development   | Development versions of the sources. (Unstable)        |  [Click me!](https://thenetsky.github.io/extensions-mangastream/dev/)    |
+Kalau tombolnya tidak membuka Paperback, tambahkan alamatnya sendiri di Settings, lalu Extensions:
 
+| Paperback | Alamat repo |
+|-----------|-------------|
+| 0.9 (versi App Store) | `https://naufaljct48.github.io/nopools-ext/0.9` |
+| 0.8 | `https://naufaljct48.github.io/nopools-ext/omakase` |
 
-___
-## Other Repos
+Repo ini fork dari [TheNetsky/extensions-mangastream](https://github.com/TheNetsky/extensions-mangastream), diarsipkan dan tidak diperbarui lagi.
 
-| Repo name | Description |          Link |
-| ---        |    ----   |         --- |
-| Netsky's Extensions   | Some other sources of mine!        |  [Click me!](https://thenetsky.github.io/netskys-extensions/)    |
-| BuddyComplex Extensions   | My generic class BuddyComplex repo with more sources!        |  [Click me!](https://thenetsky.github.io/extensions-buddycomplex/)    |
+## English
+This is an old fork of [TheNetsky/extensions-mangastream](https://github.com/TheNetsky/extensions-mangastream) and is no longer updated. Indonesian sources for Paperback 0.9 and 0.8 are at [nopools-ext](https://github.com/naufaljct48/nopools-ext).
